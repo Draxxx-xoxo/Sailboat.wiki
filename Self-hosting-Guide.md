@@ -28,3 +28,23 @@ db=sailboat
 passwd=DB_PASSWORD
 port=5432
 ```
+
+### API
+Make sure that postgresql has been installed locally or running on a server.
+In the Sailboat folder on terminal, run `cd API` 
+Run `npm ci` to install the required packages
+Create an `.env` file with the following
+
+```
+HOST=0.0.0.0
+PORT=1337
+APP_KEYS=
+API_TOKEN_SALT=
+ADMIN_JWT_SECRET=
+JWT_SECRET=
+```
+
+You are to leave everything blank except the host and port
+Lastly run `npm run develop`
+
+This should create all the required tables for the bot to function properly
