@@ -19,6 +19,7 @@ Copy the .example.env file and rename it to .env and fill in the database inform
 #Discord Token
 sailboat_token=ADD_TOKEN_HERE
 sailboat_clientID=ADD_CLINET_ID_HERE
+admin_guild_id=YOUR_GUILD_ID
 
 #Database
 user=USERNAME
